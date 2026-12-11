@@ -108,9 +108,9 @@ controller_server:
       lookahead_time: 1.5
       use_velocity_scaled_lookahead_dist: false
       use_rotate_to_heading: true
-      rotate_to_heading_angular_vel: 1.5
+      rotate_to_heading_angular_vel: 1.8
       rotate_to_heading_min_angle: 0.785
-      max_angular_accel: 2.5
+      max_angular_accel: 3.0
       allow_reversing: false
       use_collision_detection: true
       max_allowed_time_to_collision_up_to_carrot: 1.0
@@ -242,7 +242,7 @@ behavior_server:
     robot_base_frame: base_link
     transform_tolerance: 0.1
     simulate_ahead_time: 2.0
-    max_rotational_vel: 1.5
+    max_rotational_vel: 1.8
     min_rotational_vel: 1.0
     rotational_acc_lim: 2.0
 
@@ -283,10 +283,10 @@ velocity_smoother:
     stamp_smoothed_velocity_with_smoothing_time: False
     scale_velocities: False
     feedback: "OPEN_LOOP"
-    max_velocity: [0.2, 0.0, 1.5]
-    min_velocity: [-0.2, 0.0, -1.5]
-    max_accel: [1.0, 0.0, 2.5]
-    max_decel: [-1.0, 0.0, -2.5]
+    max_velocity: [0.2, 0.0, 1.8]
+    min_velocity: [-0.2, 0.0, -1.8]
+    max_accel: [1.0, 0.0, 3.0]
+    max_decel: [-1.0, 0.0, -3.0]
     odom_topic: "/odometry/filtered"
     odom_duration: 0.1
     deadband_velocity: [0.0, 0.0, 0.0]
